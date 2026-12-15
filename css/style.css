@@ -804,6 +804,7 @@ p { margin: 0; }
   margin-bottom: 10px;
 }
 .intel-item h4 { font-size: 1rem; }
+.intel-item .ii-sub { margin: 0 0 10px; font-size: 0.92rem; color: var(--ink-soft, var(--ink-faint)); line-height: 1.5; }
 .intel-item .ii-date { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-faint); }
 .intel-links { display: flex; gap: 16px; font-family: var(--font-mono); font-size: 0.8rem; flex-wrap: wrap; }
 .intel-links a { display: inline-flex; align-items: center; gap: 5px; }

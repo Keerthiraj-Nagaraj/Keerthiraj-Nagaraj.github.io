@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body class="page-research">
 
@@ -75,8 +75,8 @@
 
       <div class="card article-card">
         <div class="art-meta">Unit 42</div>
-        <h3>Graph Neural Networks for Threat Detection</h3>
-        <p>How GNNs map and identify malicious campaign infrastructure at scale — the research foundation behind GraPhish and the patented proactive-crawling system.</p>
+        <h3>Graph AI for Phishing Detection</h3>
+        <p>How graph AI maps and identifies malicious campaign infrastructure at scale — the research foundation behind GraPhish and the patented proactive-crawling system.</p>
         <div class="card-footer">
           <a href="https://unit42.paloaltonetworks.com/graph-neural-networks/" target="_blank" rel="noopener">Read article ↗</a>
           <a href="https://www.linkedin.com/feed/update/urn:li:share:7284965264549408769/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -108,6 +108,17 @@
         <div class="card-footer">
           <a href="https://www.wicys.org/event/webinar-can-ai-agents-make-you-cyber-smarter/" target="_blank" rel="noopener">Event page ↗</a>
           <span class="muted">Jul 14, 2026 · WiCyS</span>
+        </div>
+      </div>
+
+      <div class="card article-card talk-card" id="waiti-talk">
+        <div class="art-meta">Workshop Paper &amp; Talk · WAITI 2026 (co-located with ACSAC 2026)</div>
+        <h3>Ghost in the Registry: Proactive Threat Intelligence for LLM Hallucinated Browser Extensions</h3>
+        <p>Research on a risk that is easy to overlook: when an AI assistant recommends a browser extension that does not exist, an attacker can register that name and wait for users to install it. We show how to assess this threat proactively and how to defend browsers against it.</p>
+        <div class="card-footer">
+          <a href="https://waiti-workshop.github.io/" target="_blank" rel="noopener">Workshop site ↗</a>
+          <a href="https://www.acsac.org/2026/workshops/waiti/WAITI2026-Agenda.pdf" target="_blank" rel="noopener">Agenda ↗</a>
+          <span class="muted">Dec 7, 2026 · Los Angeles</span>
         </div>
       </div>
     </div>
@@ -161,7 +172,52 @@
     <div class="intel-list">
 
       <div class="intel-item intel-tone-a">
-        <div class="ii-top"><h4>Cloud-hosted browser lock scareware/tech support scam</h4><span class="ii-date mono">2026-09-28</span></div>
+        <div class="ii-top"><h4>Fake “Vote to List Token” crypto-exchange pages funnel visitors into a wallet drainer</h4><span class="ii-date mono">2026-11-25</span></div>
+        <p class="ii-sub">56 pages on ~36 pages.dev preview subdomains fake community votes and social proof, then open a Solana/EVM wallet-connect flow that drains wallets.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Wallet Drainer</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-25-Vote_to_list_token-social-lure-for-crypto-wallet-drainers.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/fake-crypto-exchange-vote-to-list-token-ugcPost-7531511555935637505-tk5S/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2125745874139492764" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Fake PDF reader pages deliver RMM software through a browser-in-the-browser window</h4><span class="ii-date mono">2026-11-20</span></div>
+        <p class="ii-sub">49 pages mimic a PDF viewer download that installs ScreenConnect and FleetDeck remote-management agents, with Telegram bot alerts and a fake maintenance page to dodge scanners.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-malware">RMM Abuse</span><span class="ioc-tag tag-phishing">Browser-in-the-Browser</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/browserinthebrowser-rmm-ugcPost-7529674703733555200-ruTl/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2123909022675849" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Three phishing campaigns using graphics-based lures</h4><span class="ii-date mono">2026-11-04</span></div>
+        <p class="ii-sub">1,740 detections from May to October 2026 keep lure text out of the DOM by drawing it as images, canvas or SVG, including a fake PDF viewer and a fake QR login page.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-ai">Evasion</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-04-Phishing-Campaigns-Using-Graphics-Based-Lures.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/phishing-canvas-svg-ugcPost-7524200382730838016-OII5/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2118434702390333624" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Phishing pages hosted on AI-based site builders</h4><span class="ii-date mono">2026-10-21</span></div>
+        <p class="ii-sub">Pages on Lovable, Framer, Bolt, Replit and Netlify each carry a unique DOM hash, evading hash-based signatures, and many send stolen form data to Telegram or Discord.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-ai">AI Site Builders</span><span class="ioc-tag tag-phishing">Phishing</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-21-phishing-pages-hosted-on-AI-based-site-builders.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/phishing-pages-built-on-ai-based-site-builders-ugcPost-7519163946751143936-RqH_/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2113398262094831991" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Cloud-hosted browser-locker scareware / tech support scam</h4><span class="ii-date mono">2026-09-28</span></div>
+        <p class="ii-sub">Fake “account disabled” and “virus found” popups lead to a full-browser lockout, likely delivered through social media and search malvertising.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Scareware</span><span class="ioc-tag tag-scam">Tech Support Scam</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-09-28-Cloud-Hosted-Browser-Locker-Scareware.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -171,8 +227,9 @@
       </div>
 
       <div class="intel-item intel-tone-b">
-        <div class="ii-top"><h4>Montana Empire — AI-driven phishing infrastructure</h4><span class="ii-date mono">2026-04-07</span></div>
-        <div class="ioc-tags"><span class="ioc-tag tag-ai">AI-driven</span><span class="ioc-tag tag-phishing">Phishing</span></div>
+        <div class="ii-top"><h4>Montana Empire — AI-assisted phishing kit impersonating a Turkish e-commerce platform</h4><span class="ii-date mono">2026-04-07</span></div>
+        <p class="ii-sub">A phishing kit mimics four storefronts of a national postal service e-commerce platform, named after a phrase in its admin panel.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-ai">AI-assisted</span><span class="ioc-tag tag-phishing">Phishing</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-04-07-Montana-Empire.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
           <a href="https://www.linkedin.com/posts/unit42_ai-phishing-activity-7447644945215119360-3ohE/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -181,7 +238,19 @@
       </div>
 
       <div class="intel-item intel-tone-a">
-        <div class="ii-top"><h4>SEO poisoning campaign — traffic ticket search portal phishing</h4><span class="ii-date mono">2026-01-30</span></div>
+        <div class="ii-top"><h4>Tech support scam pages trap Japanese-speaking victims in the browser</h4><span class="ii-date mono">2026-02-20</span></div>
+        <p class="ii-sub">Scam pages abuse fullscreen, keyboard and Web Worker APIs to freeze the browser, sit on Windows-branded cloud subdomains, and stay encrypted until a URL fragment key is supplied.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Tech Support Scam</span><span class="ioc-tag tag-scam">Browser Lock</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-02-20-IOCs-for-tech-support-scam-activity.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_tech-support-scams-targeting-japanese-victims-activity-7430650011677335552-dEjt/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2024884387238613032" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Canadian traffic-ticket portal phishing through SEO poisoning</h4><span class="ii-date mono">2026-01-30</span></div>
+        <p class="ii-sub">Poisoned search results lead victims to fake traffic-ticket portals impersonating the Government of Canada and six provincial agencies.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">SEO Poisoning</span><span class="ioc-tag tag-phishing">Phishing</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-01-30-IOCs-for-traffic-ticket-search-portal-themed-phishing.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -190,8 +259,9 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
-        <div class="ii-top"><h4>Multi-Stage Android Malware Campaign</h4><span class="ii-date mono">2025-10-16</span></div>
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Multi-stage Android malware distribution campaign</h4><span class="ii-date mono">2025-10-16</span></div>
+        <p class="ii-sub">Adult-content lures drive a multi-stage Android malware network that uses obfuscated payloads to evade detection.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-malware">Android</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-10-16-Multi-Stage-Android-Malware-Campaign.md" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -200,8 +270,31 @@
         </div>
       </div>
 
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>“C2-Sock” phishing campaign with real-time WebSocket control</h4><span class="ii-date mono">2025-10-15</span></div>
+        <p class="ii-sub">A Chinese-language phishing kit streams keystrokes, fingerprints devices and changes page content live over WebSockets, creating a persistent C2 channel in the victim's browser.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-malware">Keylogging</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-10-15-C2-sock-phishing-campaign.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_phishing-keylog-websockets-activity-7384641303621464064-Ssu1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1978875677962088507" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
       <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Updated smishing URL tactics abuse the “@” symbol</h4><span class="ii-date mono">2025-10-02</span></div>
+        <p class="ii-sub">At least 2,170 smishing URLs put a trusted brand before an “@”, so browsers navigate to the attacker's domain, combined with cloaking and aged hostnames.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-smishing">Smishing</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-10-02-IOCs-for-updated-smishing-URL-tactics.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_smishing-activity-7379632545480716288-eAyB/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1973866907909398771" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Chinese-language campaign impersonating legitimate applications</h4><span class="ii-date mono">2025-05-30</span></div>
+        <p class="ii-sub">Sites in Chinese impersonate over 40 legitimate software applications to distribute malware.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-05-30-IOCs-for-Chinese-language-campaign-impersonating-legitimate-applications.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -210,8 +303,31 @@
         </div>
       </div>
 
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Domains impersonating OnChain to steal WalletConnect credentials</h4><span class="ii-date mono">2025-04-23</span></div>
+        <p class="ii-sub">At least 45 domains posing as the OnChain blockchain developer platform use QR-code login pages to harvest WalletConnect credentials.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Phishing</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-04-23-IOCs-for-domains-impersonating-OnChain.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_scam-phishing-crypto-activity-7320893239681523714-kSMT/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1915127600562741679" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
       <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Evasive pastejacking campaign pushing Legion Loader</h4><span class="ii-date mono">2025-03-31</span></div>
+        <p class="ii-sub">A clipboard-hijacking web chain tricks victims into pasting commands into the Run window, installing Legion Loader through one-time MSI links behind multiple cloaking layers.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-malware">Clipboard Hijacking</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-03-31-IOCs-for-evasive-campaign-pushing-Legion-Loader.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_pastejacking-clipboardhijacking-legionloader-activity-7312586510409572353-OH4t/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1906820885865988184" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Chinese-language trojanized installers (Gh0st RAT)</h4><span class="ii-date mono">2025-03-19</span></div>
+        <p class="ii-sub">Over 2,000 domains registered in February and March 2025 impersonate Chinese-language software sites to distribute trojanized installers.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">RAT</span><span class="ioc-tag tag-malware">Trojanized</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-03-19-IOCs-for-Chinese-Language-trojanized-installers.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -220,8 +336,9 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
-        <div class="ii-top"><h4>Crypto investment scam phishing campaign</h4><span class="ii-date mono">2025-02-06</span></div>
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Crypto investment scam and phishing campaign</h4><span class="ii-date mono">2025-02-06</span></div>
+        <p class="ii-sub">42 malicious domains impersonate cryptocurrency brands including Coinbase and Independent Reserve to lure victims into fake investment schemes.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Phishing</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-02-06-IOCs-for-Crypto-investment-scam-phishing-campaign.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -230,8 +347,31 @@
         </div>
       </div>
 
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Holiday phishing domains impersonating booking sites, banks and crypto wallets</h4><span class="ii-date mono">2024-11-13</span></div>
+        <p class="ii-sub">A single actor registered 550+ previously expired domains for phishing; most are stockpiled, and 90% of active ones front through Cloudflare.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-scam">Dropcaught Domains</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-11-13-phishing-domains-for-the-holidays.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_phishing-activity-7262559881285517312-pX_v/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1856794256310161795" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
       <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Cash and loan financial scam domains</h4><span class="ii-date mono">2024-11-04</span></div>
+        <p class="ii-sub">32 dropcaught domains run fake cash-loan offers built to harvest SSNs, bank routing numbers and driver's license details.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Financial Scam</span><span class="ioc-tag tag-phishing">Dropcaught Domains</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-11-04-IOCs-for-cash-and-loan-scam.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_phishing-scam-dropcaught-activity-7260314072762507264-wEEX/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1854550444778881160" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>xAI crypto token presale scam</h4><span class="ii-date mono">2024-10-30</span></div>
+        <p class="ii-sub">25 domains impersonating xAI swap BTC, ETH and DOGE for xAI tokens, promising bonuses to early investors.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-10-30-IOCs-for-xAI-crypto-scam.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -240,9 +380,10 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
-        <div class="ii-top"><h4>Phishing campaign IOCs</h4><span class="ii-date mono">2024-10-28</span></div>
-        <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span></div>
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Phishing infrastructure impersonating cybersecurity vendors and VPN providers</h4><span class="ii-date mono">2024-10-28</span></div>
+        <p class="ii-sub">Root domains named after security and VPN vendors host phishing pages, some previously reported as VPN phishing.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-10-28-IOCs-for-phising-campaign.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
           <a href="https://www.linkedin.com/posts/unit42_phishing-activity-7257130348055048193-VBuX/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -250,9 +391,10 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
-        <div class="ii-top"><h4>Fake shopping scam sites</h4><span class="ii-date mono">2024-10-14</span></div>
-        <div class="ioc-tags"><span class="ioc-tag tag-scam">Shopping Scam</span><span class="ioc-tag tag-scam">Fraud</span></div>
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>“Penguin Mall” fake shopping scam sites</h4><span class="ii-date mono">2024-10-14</span></div>
+        <p class="ii-sub">Fake e-commerce sites on dropcaught domains imitate legitimate shops, favor cryptocurrency payments and rely on too-good-to-be-true deals.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Shopping Scam</span><span class="ioc-tag tag-scam">Dropcaught Domains</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-10-14-IOCs-for-fake-shopping-scam-sites.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
           <a href="https://www.linkedin.com/posts/unit42_scam-dropcaught-shoppingscams-activity-7251984189271519232-V86d/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -260,8 +402,9 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
-        <div class="ii-top"><h4>Domains spoofing Deribit (crypto scam)</h4><span class="ii-date mono">2024-09-25</span></div>
+      <div class="intel-item intel-tone-b">
+        <div class="ii-top"><h4>Domains spoofing Deribit crypto trading platform</h4><span class="ii-date mono">2024-09-25</span></div>
+        <p class="ii-sub">Look-alike domains impersonating Deribit, found by pivoting from seed domains with Graph AI.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Domain Spoof</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-09-25-IOCs-for-domains-spoofing-Deribit.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
@@ -270,8 +413,20 @@
         </div>
       </div>
 
+      <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Massive RDGA domains from Revolver Rabbit</h4><span class="ii-date mono">2024-09-20</span></div>
+        <p class="ii-sub">1.5M+ algorithmically generated domains, mostly .bond, tied to Revolver Rabbit, which also monetizes redirects through cash-parking pages and delivers XLoader (FormBook).</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-malware">DGA</span><span class="ioc-tag tag-malware">XLoader</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-09-20-IOCs-for-Revolver-Rabbit-RDGA.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/unit42_rdga-revolverrabbit-xloader-activity-7242980352632242176-hwN5/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/1837214713639293061" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
       <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Domains impersonating postal services (smishing)</h4><span class="ii-date mono">2024-08-07</span></div>
+        <p class="ii-sub">Newly registered domains impersonating postal services worldwide, used in ongoing smishing and phishing campaigns.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-smishing">Smishing</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
         <div class="intel-links" style="margin-top:10px;">
           <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2024-08-07-domains-impersonating-postal-services.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
