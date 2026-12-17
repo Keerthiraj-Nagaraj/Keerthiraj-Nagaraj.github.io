@@ -172,6 +172,17 @@
     <div class="intel-list">
 
       <div class="intel-item intel-tone-a">
+        <div class="ii-top"><h4>Fake “Wallet Vulnerability Fix” pages use security-advisory and CVE language to ask for recovery phrases</h4><span class="ii-date mono">2026-12-16</span></div>
+        <p class="ii-sub">Seven fake wallet and exchange pages, seen Dec 2–9, 2026, pair a CVE or firmware-patch pretext with a recovery-phrase request; code on one captured page posts the phrase to a backend.</p>
+        <div class="ioc-tags"><span class="ioc-tag tag-scam">Recovery Phrase Theft</span><span class="ioc-tag tag-phishing">Phishing</span></div>
+        <div class="intel-links" style="margin-top:10px;">
+          <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt" target="_blank" rel="noopener">GitHub IOCs ↗</a>
+          <a href="https://www.linkedin.com/posts/phishing-ugcPost-7539054275197403139-5sX-/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://x.com/Unit42_Intel/status/2133288590075449597" target="_blank" rel="noopener">X ↗</a>
+        </div>
+      </div>
+
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Fake “Vote to List Token” crypto-exchange pages funnel visitors into a wallet drainer</h4><span class="ii-date mono">2026-11-25</span></div>
         <p class="ii-sub">56 pages on ~36 pages.dev preview subdomains fake community votes and social proof, then open a Solana/EVM wallet-connect flow that drains wallets.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Wallet Drainer</span></div>
@@ -182,7 +193,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Fake PDF reader pages deliver RMM software through a browser-in-the-browser window</h4><span class="ii-date mono">2026-11-20</span></div>
         <p class="ii-sub">49 pages mimic a PDF viewer download that installs ScreenConnect and FleetDeck remote-management agents, with Telegram bot alerts and a fake maintenance page to dodge scanners.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">RMM Abuse</span><span class="ioc-tag tag-phishing">Browser-in-the-Browser</span></div>
@@ -193,7 +204,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Three phishing campaigns using graphics-based lures</h4><span class="ii-date mono">2026-11-04</span></div>
         <p class="ii-sub">1,740 detections from May to October 2026 keep lure text out of the DOM by drawing it as images, canvas or SVG, including a fake PDF viewer and a fake QR login page.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-ai">Evasion</span></div>
@@ -204,7 +215,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Phishing pages hosted on AI-based site builders</h4><span class="ii-date mono">2026-10-21</span></div>
         <p class="ii-sub">Pages on Lovable, Framer, Bolt, Replit and Netlify each carry a unique DOM hash, evading hash-based signatures, and many send stolen form data to Telegram or Discord.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-ai">AI Site Builders</span><span class="ioc-tag tag-phishing">Phishing</span></div>
@@ -215,7 +226,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Cloud-hosted browser-locker scareware / tech support scam</h4><span class="ii-date mono">2026-09-28</span></div>
         <p class="ii-sub">Fake “account disabled” and “virus found” popups lead to a full-browser lockout, likely delivered through social media and search malvertising.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Scareware</span><span class="ioc-tag tag-scam">Tech Support Scam</span></div>
@@ -226,7 +237,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Montana Empire — AI-assisted phishing kit impersonating a Turkish e-commerce platform</h4><span class="ii-date mono">2026-04-07</span></div>
         <p class="ii-sub">A phishing kit mimics four storefronts of a national postal service e-commerce platform, named after a phrase in its admin panel.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-ai">AI-assisted</span><span class="ioc-tag tag-phishing">Phishing</span></div>
@@ -237,7 +248,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Tech support scam pages trap Japanese-speaking victims in the browser</h4><span class="ii-date mono">2026-02-20</span></div>
         <p class="ii-sub">Scam pages abuse fullscreen, keyboard and Web Worker APIs to freeze the browser, sit on Windows-branded cloud subdomains, and stay encrypted until a URL fragment key is supplied.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Tech Support Scam</span><span class="ioc-tag tag-scam">Browser Lock</span></div>
@@ -248,7 +259,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Canadian traffic-ticket portal phishing through SEO poisoning</h4><span class="ii-date mono">2026-01-30</span></div>
         <p class="ii-sub">Poisoned search results lead victims to fake traffic-ticket portals impersonating the Government of Canada and six provincial agencies.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">SEO Poisoning</span><span class="ioc-tag tag-phishing">Phishing</span></div>
@@ -259,7 +270,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Multi-stage Android malware distribution campaign</h4><span class="ii-date mono">2025-10-16</span></div>
         <p class="ii-sub">Adult-content lures drive a multi-stage Android malware network that uses obfuscated payloads to evade detection.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-malware">Android</span></div>
@@ -270,7 +281,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>“C2-Sock” phishing campaign with real-time WebSocket control</h4><span class="ii-date mono">2025-10-15</span></div>
         <p class="ii-sub">A Chinese-language phishing kit streams keystrokes, fingerprints devices and changes page content live over WebSockets, creating a persistent C2 channel in the victim's browser.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-malware">Keylogging</span></div>
@@ -281,7 +292,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Updated smishing URL tactics abuse the “@” symbol</h4><span class="ii-date mono">2025-10-02</span></div>
         <p class="ii-sub">At least 2,170 smishing URLs put a trusted brand before an “@”, so browsers navigate to the attacker's domain, combined with cloaking and aged hostnames.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-smishing">Smishing</span></div>
@@ -292,7 +303,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Chinese-language campaign impersonating legitimate applications</h4><span class="ii-date mono">2025-05-30</span></div>
         <p class="ii-sub">Sites in Chinese impersonate over 40 legitimate software applications to distribute malware.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
@@ -303,7 +314,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Domains impersonating OnChain to steal WalletConnect credentials</h4><span class="ii-date mono">2025-04-23</span></div>
         <p class="ii-sub">At least 45 domains posing as the OnChain blockchain developer platform use QR-code login pages to harvest WalletConnect credentials.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Phishing</span></div>
@@ -314,7 +325,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Evasive pastejacking campaign pushing Legion Loader</h4><span class="ii-date mono">2025-03-31</span></div>
         <p class="ii-sub">A clipboard-hijacking web chain tricks victims into pasting commands into the Run window, installing Legion Loader through one-time MSI links behind multiple cloaking layers.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">Malware</span><span class="ioc-tag tag-malware">Clipboard Hijacking</span></div>
@@ -325,7 +336,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Chinese-language trojanized installers (Gh0st RAT)</h4><span class="ii-date mono">2025-03-19</span></div>
         <p class="ii-sub">Over 2,000 domains registered in February and March 2025 impersonate Chinese-language software sites to distribute trojanized installers.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">RAT</span><span class="ioc-tag tag-malware">Trojanized</span></div>
@@ -336,7 +347,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Crypto investment scam and phishing campaign</h4><span class="ii-date mono">2025-02-06</span></div>
         <p class="ii-sub">42 malicious domains impersonate cryptocurrency brands including Coinbase and Independent Reserve to lure victims into fake investment schemes.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Phishing</span></div>
@@ -347,7 +358,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Holiday phishing domains impersonating booking sites, banks and crypto wallets</h4><span class="ii-date mono">2024-11-13</span></div>
         <p class="ii-sub">A single actor registered 550+ previously expired domains for phishing; most are stockpiled, and 90% of active ones front through Cloudflare.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-scam">Dropcaught Domains</span></div>
@@ -358,7 +369,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Cash and loan financial scam domains</h4><span class="ii-date mono">2024-11-04</span></div>
         <p class="ii-sub">32 dropcaught domains run fake cash-loan offers built to harvest SSNs, bank routing numbers and driver's license details.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Financial Scam</span><span class="ioc-tag tag-phishing">Dropcaught Domains</span></div>
@@ -369,7 +380,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>xAI crypto token presale scam</h4><span class="ii-date mono">2024-10-30</span></div>
         <p class="ii-sub">25 domains impersonating xAI swap BTC, ETH and DOGE for xAI tokens, promising bonuses to early investors.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span></div>
@@ -380,7 +391,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Phishing infrastructure impersonating cybersecurity vendors and VPN providers</h4><span class="ii-date mono">2024-10-28</span></div>
         <p class="ii-sub">Root domains named after security and VPN vendors host phishing pages, some previously reported as VPN phishing.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-phishing">Phishing</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
@@ -391,7 +402,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>“Penguin Mall” fake shopping scam sites</h4><span class="ii-date mono">2024-10-14</span></div>
         <p class="ii-sub">Fake e-commerce sites on dropcaught domains imitate legitimate shops, favor cryptocurrency payments and rely on too-good-to-be-true deals.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Shopping Scam</span><span class="ioc-tag tag-scam">Dropcaught Domains</span></div>
@@ -402,7 +413,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Domains spoofing Deribit crypto trading platform</h4><span class="ii-date mono">2024-09-25</span></div>
         <p class="ii-sub">Look-alike domains impersonating Deribit, found by pivoting from seed domains with Graph AI.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-scam">Crypto Scam</span><span class="ioc-tag tag-phishing">Domain Spoof</span></div>
@@ -413,7 +424,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-a">
+      <div class="intel-item intel-tone-b">
         <div class="ii-top"><h4>Massive RDGA domains from Revolver Rabbit</h4><span class="ii-date mono">2024-09-20</span></div>
         <p class="ii-sub">1.5M+ algorithmically generated domains, mostly .bond, tied to Revolver Rabbit, which also monetizes redirects through cash-parking pages and delivers XLoader (FormBook).</p>
         <div class="ioc-tags"><span class="ioc-tag tag-malware">DGA</span><span class="ioc-tag tag-malware">XLoader</span></div>
@@ -424,7 +435,7 @@
         </div>
       </div>
 
-      <div class="intel-item intel-tone-b">
+      <div class="intel-item intel-tone-a">
         <div class="ii-top"><h4>Domains impersonating postal services (smishing)</h4><span class="ii-date mono">2024-08-07</span></div>
         <p class="ii-sub">Newly registered domains impersonating postal services worldwide, used in ongoing smishing and phishing campaigns.</p>
         <div class="ioc-tags"><span class="ioc-tag tag-smishing">Smishing</span><span class="ioc-tag tag-phishing">Impersonation</span></div>
